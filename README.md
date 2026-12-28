@@ -1,4 +1,6 @@
-![Dark navy banner with a geometric network pattern and a white GitHub logo on the right. Text reads Hello World! I'm Alka and Web Delopment | Student. The clean, welcoming design has a modern technology-focused tone.](img\github-header-banner.png)
+<p align="center">
+  <img src="https://raw.githubusercontent.com/alkaxfrd/alkaxfrd/main/img/github-header-banner.png" width="100%" alt="Alkafrd GitHub Banner">
+</p>
 
 <!-- ## Hello, World! I'm Alka! 👋 -->
 ### About Me :
