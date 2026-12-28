@@ -1,6 +1,4 @@
-<p align="center">
-  <img src="https://raw.githubusercontent.com/alkaxfrd/alkaxfrd/main/img/github-header-banner-v2.png" width="100%" alt="Alkafrd GitHub Banner">
-</p>
+![Alkafrd GitHub Banner](https://raw.githubusercontent.com/alkaxfrd/alkaxfrd/main/img/github-header-banner-v2.png)
 
 <!-- ## Hello, World! I'm Alka! 👋 -->
 ### About Me :
