@@ -1,5 +1,5 @@
 <p align="center">
-  <img src="https://raw.githubusercontent.com/alkaxfrd/alkaxfrd/main/img/github-header-banner.png" width="100%" alt="Alkafrd GitHub Banner">
+  <img src="https://github.com/alkaxfrd/alkaxfrd/blob/main/img/github-header-banner.png" width="100%" alt="Alkafrd GitHub Banner">
 </p>
 
 <!-- ## Hello, World! I'm Alka! 👋 -->
